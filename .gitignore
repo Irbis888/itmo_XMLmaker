@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.sqlite*
+*.db
+*.db-*
+*.[xX][mM][lL]
